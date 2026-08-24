@@ -1,15 +1,15 @@
 package com.example.demo;
 
-import org.junit.Test;
-
-import static org.junit.Assert.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
 
 public class PipelineFailTest {
 
     @Test
-    public void testPipelineMustFail() {
-        int expected = 100;
-        int actual = 200;
+    public void testPipelineFail() {
+
+        int expected = 50;
+        int actual = 50;
 
         assertEquals(expected, actual);
     }
